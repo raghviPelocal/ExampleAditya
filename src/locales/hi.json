@@ -1,0 +1,137 @@
+{
+  "exampleModule": {
+    "key1": "value1456456",
+    "key2": "value1",
+    "key3": "value1"
+  },
+  "tncModule": {
+    "headerText": "By clicking “Continue” you are agreeing to ABHFL’s terms and conditions.",
+    "text1": "I agree to the Terms and Conditions and Privacy Policy. I authorize Aditya Birla Housing Finance Limited ",
+    "text2": "to access my credit report from credit bureaus ",
+    "text4": "and",
+    "text5": " store it to process my loan application.\n",
+    "text6": "\nI give my consent to Aditya Birla Housing Finance Limited as the lender and respective Aditya Birla Capital Companies and/ or their authorized third party service providers ",
+    "text7": "to receive, collect, store, and verify my credit information ",
+    "text8": "from credit information bureaus and ",
+    "text9": "bank statements for income verification ",
+    "text10": "for processing my loan application.",
+    "btnText1": "Yes, I confirm. Continue"
+  },
+  "rpEmailVerification": {
+    "headerText1": "Let us ",
+    "headerText2": "verify ",
+    "headerText3": "your email id",
+    "headerText4": "So that we can send relevant communication via email as well",
+    "subscriptionText": "Subscribe to ABHFL Newsletter and Offer communications"
+  },
+  "panDetails": {
+    "heading": "PAN Details",
+    "subHeading": "To reduce your data entry efforts & faster onboarding",
+    "panEnter": "Enter Your PAN",
+    "note": "Note: PAN image is for visual reference only",
+    "yesText": "Yes, that’s correct",
+    "noText": "No, that’s not me",
+    "whyPan": "Why PAN is mandatory?",
+    "text1": "1. To fetch your credit score ",
+    "text2": "2. To comply with regulatory guidelines",
+    "text3": "3. To send you birthday wishes on your DOB",
+    "text4": "4. To avoid typos in capturing your name",
+    "checkText": "check eligibility",
+    "continue": "Continue"
+  },
+  "panCardItems": {
+    "text1": "स्थायी लेखा संख्या कार्ड",
+    "text2": "Permanent Account Number Card",
+    "text3": "नाम",
+    "text4": "/Name",
+    "text5": "पिता का नाम",
+    "text6": "/Father’s Name",
+    "text7": "जन्म की तारीख",
+    "text8": "/Date of Birth",
+    "text9": "हस्ताक्षर",
+    "text10": "/Signature"
+  },
+  "rpDocReadyInfo": {
+    "justLabel": "JUST",
+    "twoText": "2",
+    "subHeaderLabel": "It takes just 02 minutes to sign up and start business",
+    "contentText": "Let us keep the below documents ready for lightening fast sign up",
+    "panCardLabel": "PAN Card",
+    "aadharCardLabel": "Aadhaar Card",
+    "bankAccountLabel": "Bank account details",
+    "yourSelfieLabel": "Your Selfie",
+    "gstinLabel": "Regular GSTIN (if applicable)",
+    "continueLabel": "Continue"
+  },
+  "rpOtp": {
+    "enterOtp": "Enter OTP",
+    "otpSentLabel": "OTP sent to ",
+    "resentOtp": "Resent OTP",
+    "zeroes": "00:",
+    "noButtonLabel": "No, that’s not me",
+    "mobileVerified": "Mobile Number verified successfully"
+  },
+  "salutations": {
+    "mr": "Mr",
+    "ms": "Ms",
+    "mrs": "Mrs"
+  },
+  "aadharDetails": {
+    "heading": "Aadhaar Details",
+    "heading1": "Aadhaar Number",
+    "subHeading": "So that you don’t need to do physical paper signature",
+    "enterAadhaar": "Enter Your Aadhaar Number",
+    "checkText": "I agree and hereby authorize Aditya Birla Housing Finance Ltd. to fetch my personal details from UIDAI.\nThe information provided here is true to my knowledge and can be verified by any competent authority licensed by GoI.",
+    "continue": "Continue",
+    "note": "Yes, this image is also for visual reference only",
+    "yesText": "Yes, that’s correct",
+    "noText": "No, that’s not me"
+  },
+  "rpBusinessLocation": {
+    "businessLocationTitle": "Business Location",
+    "businessLocationContent": "Branch where you business will be tagged..",
+    "placeholderText": "Select",
+    "letsProceed": "Let’s Proceed"
+  },
+
+  "rpUploadSelfie": {
+    "headerText1": "It’s time for your selfie",
+    "subscriptionText": "Make sure your face is clearly visible.",
+    "proceed": "Proceed"
+  },
+  "eSign": {
+    "termsScreen": {
+      "termsHeading": "Please read below terms and conditions.",
+      "point1":"I hereby declares that I am tax resident of India (not an NRI) and that I comply with FATCA declaration. I declare that I am neither politically exposed nor related to a politically exposed person.",
+      "point2":"I agree that he will have to enter and validate my GSTIN and bank account before claiming any payout/commission from ABHFL.",
+      "point3":"I understand that without completing related party verification, my office and residence address verification, if applicable, I shall not receive any payout/commission from ABHFL for for leads shared by me and disbursed by ABHFL.",
+      "point4":"I agree with terms and conditions, declaration related to TRAI and MSME if applicable",
+      "text2":"Proceed for e-sign on final agreement",
+      "text3":"I have read and understood all above\nguidelines and conditions", 
+      "cta":"I accept and confirm" 
+    },
+    "homeScreen": {
+      "termsHeading": "What is e-Sign agreement?",
+      "point1":"An official and legal document with terms and condition to comply with regulatory norms and organizations policies defined for business activities.",
+      "point2":"e-Sign functionality will allow you to captured digital signature through your AADHAAR linked mobile number.",
+      "point3":"An OTP will be received on your registered mobile number, once submitted system will capture your digital signature which will be a valid legal document record.",
+      "cta":"Continue" 
+    },
+    "pdfViewer":{
+      "eSigningn": "e-signing . . . .",
+      "documentId": "Agreement ID : ABHFL-RP27521123-15032300317",
+      "cta":"I accept and Signing Now"
+    },
+    "signedDoc":{
+      "bottomText":"Agreement has successfully been e-signed.\nEmail copy and login credentials sent on email and WhatsApp",
+      "cta":"Start Business with ABHFL"
+    },
+    "loadingSuccess":{
+      "prefix":"Dear",
+      "subHeading":"You have successfully been onboarded with us as a Referral Partner distributor. Please find details below.",
+      "name":"Your Name",
+      "location":"Your Location",
+      "cta":"Back to Sign In"
+    }
+  }
+}

@@ -1,0 +1,138 @@
+import { StyleSheet } from 'react-native';
+
+export default () => StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#f4f4f4',
+    padding: 12,
+    marginTop:50
+  },
+  titleRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginBottom: 12,
+  },
+  iconLarge: {
+    width: 38,
+    height: 38,
+    borderRadius: 19,
+    backgroundColor: '#e0ebf7',
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginRight: 8,
+  },
+  mainTitle: {
+    fontWeight: 'bold',
+    fontSize: 18,
+    color: '#232323',
+  },
+  subtitle: {
+    color: '#888',
+    fontSize: 13,
+  },
+  card: {
+    backgroundColor: '#fff',
+    borderRadius: 8,
+    padding: 12,
+    marginBottom: 13,
+    borderWidth: 1,
+    borderColor: '#e5e5e5',
+    shadowColor: '#000',
+    shadowOpacity: 0.03,
+    shadowOffset: { width: 0, height: 1 },
+    elevation: 1,
+  },
+  row: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginBottom: 3,
+  },
+  label: {
+    fontWeight: '600',
+    fontSize: 14,
+    width: 110,
+    color: '#333',
+  },
+  value: {
+    fontSize: 14,
+    color: '#222',
+    flex: 1,
+    flexWrap: 'wrap',
+  },
+  nameRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginBottom: 2,
+  },
+  avatarIcon: {
+    width: 23,
+    height: 23,
+    borderRadius: 12,
+    backgroundColor: '#2675c9',
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginRight: 5,
+  },
+  name: {
+    color: '#2675c9',
+    fontWeight: 'bold',
+    fontSize: 16,
+  },
+  link: {
+    color: '#2675c9',
+    textDecorationLine: 'underline',
+    marginLeft: 5,
+    fontSize: 14,
+    fontWeight: '500',
+  },
+  checkbox: {
+    width: 18,
+    height: 18,
+    borderRadius: 4,
+    borderWidth: 1.2,
+    borderColor: '#b3b3b3',
+    backgroundColor: '#fff',
+    marginHorizontal: 5,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  actionRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginTop: 7,
+  },
+  actionBtn: {
+    borderColor: '#2675c9',
+    borderWidth: 1,
+    borderRadius: 5,
+    paddingHorizontal: 15,
+    paddingVertical: 4,
+    marginRight: 7,
+    marginLeft: 7,
+    minWidth: 70,
+    alignItems: 'center',
+    backgroundColor: '#fff',
+  },
+  actionBtnText: {
+    color: '#2675c9',
+    fontWeight: 'bold',
+    fontSize: 14,
+  },
+  textBtn: {
+    borderWidth: 1,
+    borderColor: '#b3b3b3',
+    borderRadius: 7,
+    backgroundColor: '#fff',
+    height: 42,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginHorizontal: 6,
+    // This makes it nearly full width like in screenshot
+  },
+  textBtnText: {
+    color: '#2675c9',
+    fontSize: 16,
+    fontWeight: '500',
+  },
+  
+});

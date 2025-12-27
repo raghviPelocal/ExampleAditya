@@ -1,0 +1,37 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/AnekLatin-Bold.ttf",
+      "sha1": "3b798e54bb35569988580eb73dc0e8384c343ad6"
+    },
+    {
+      "path": "assets/fonts/AnekLatin-ExtraBold.ttf",
+      "sha1": "c01fa76bd53bf0674f653e9293894a248e1c25a2"
+    },
+    {
+      "path": "assets/fonts/AnekLatin-ExtraLight.ttf",
+      "sha1": "3c068d7477940644e923faa0a96fecddc1effdec"
+    },
+    {
+      "path": "assets/fonts/AnekLatin-Light.ttf",
+      "sha1": "3ef2b4e620764cac3b8b4341a4cbeab25d67b85c"
+    },
+    {
+      "path": "assets/fonts/AnekLatin-Medium.ttf",
+      "sha1": "020007e10f2971f34d1365de42567fc0fbf55d6e"
+    },
+    {
+      "path": "assets/fonts/AnekLatin-Regular.ttf",
+      "sha1": "ef9683f6206fb6014c4ff7a84403c80c5616acb3"
+    },
+    {
+      "path": "assets/fonts/AnekLatin-SemiBold.ttf",
+      "sha1": "83fc7e1cc41758d5ec6ce1c98352967259655bc0"
+    },
+    {
+      "path": "assets/fonts/AnekLatin-Thin.ttf",
+      "sha1": "e77dda313e58b03bcd627b7f60dc8f93a664a27b"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+APP_CONFIG=dev
+REACT_APP_ENV=dev
+REACT_APP_BASE_PATH='
+REACT_APP_USE_INTERCEPTOR=true
+BASE_URL=https:/$()/qaapi.abhfl.binmile.com
